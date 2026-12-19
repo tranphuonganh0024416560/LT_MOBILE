@@ -22,19 +22,20 @@ class ProfilePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    const primaryBlue = Color(0xFF1E88E5);
-    const backgroundTint = Color(0xFFEAF3FC);
+    const schoolBlue = Color(0xFF1E88E5);
+    const appBarYellow = Color(0xFFF6E7B8);
+    const backgroundBeige = Color(0xFFF8F1E3);
 
     return Scaffold(
-      backgroundColor: backgroundTint,
+      backgroundColor: backgroundBeige,
       appBar: AppBar(
-        backgroundColor: primaryBlue,
-        foregroundColor: Colors.white,
+        backgroundColor: appBarYellow,
+        foregroundColor: const Color(0xFF3E3119),
         centerTitle: true,
         elevation: 0,
         title: const Text(
           'Hồ sơ cá nhân',
-          style: TextStyle(fontWeight: FontWeight.w500),
+          style: TextStyle(fontWeight: FontWeight.w600),
         ),
       ),
       body: Center(
@@ -45,11 +46,12 @@ class ProfilePage extends StatelessWidget {
             constraints: const BoxConstraints(maxWidth: 360),
             padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 32),
             decoration: BoxDecoration(
-              color: Colors.white,
+              color: const Color(0xFFFFFDF7),
               borderRadius: BorderRadius.circular(24),
+              border: Border.all(color: const Color(0xFFEBD9B2)),
               boxShadow: [
                 BoxShadow(
-                  color: Colors.black.withValues(alpha: 0.08),
+                  color: const Color(0xFF5C461B).withValues(alpha: 0.08),
                   blurRadius: 20,
                   offset: const Offset(0, 8),
                 ),
@@ -61,9 +63,10 @@ class ProfilePage extends StatelessWidget {
                 Container(
                   width: 112,
                   height: 112,
-                  decoration: const BoxDecoration(
+                  decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Color(0xFFEEEEEE),
+                    color: const Color(0xFFF3E5C2),
+                    border: Border.all(color: const Color(0xFFE2C892), width: 2),
                   ),
                   child: ClipOval(
                     child: Image.asset(
@@ -75,7 +78,7 @@ class ProfilePage extends StatelessWidget {
                         return const Icon(
                           Icons.person,
                           size: 64,
-                          color: Color(0xFF6B7280),
+                          color: Color(0xFF8A6A2B),
                         );
                       },
                     ),
@@ -88,7 +91,7 @@ class ProfilePage extends StatelessWidget {
                   style: TextStyle(
                     fontSize: 24,
                     fontWeight: FontWeight.w700,
-                    color: Color(0xFF1F2937),
+                    color: Color(0xFF2F2616),
                   ),
                 ),
                 const SizedBox(height: 16),
@@ -97,7 +100,7 @@ class ProfilePage extends StatelessWidget {
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 15,
-                    color: Color(0xFF4B5563),
+                    color: Color(0xFF5C4F38),
                   ),
                 ),
                 const SizedBox(height: 8),
@@ -106,7 +109,7 @@ class ProfilePage extends StatelessWidget {
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 15,
-                    color: Color(0xFF4B5563),
+                    color: Color(0xFF5C4F38),
                   ),
                 ),
                 const SizedBox(height: 8),
@@ -115,7 +118,7 @@ class ProfilePage extends StatelessWidget {
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 15,
-                    color: Color(0xFF4B5563),
+                    color: Color(0xFF5C4F38),
                   ),
                 ),
                 const SizedBox(height: 6),
@@ -125,7 +128,7 @@ class ProfilePage extends StatelessWidget {
                   style: TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.w600,
-                    color: primaryBlue,
+                    color: schoolBlue,
                   ),
                 ),
               ],
