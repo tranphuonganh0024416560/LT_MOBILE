@@ -58,10 +58,28 @@ class ProfilePage extends StatelessWidget {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                CircleAvatar(
-                  radius: 56,
-                  backgroundColor: const Color(0xFFEEEEEE),
-                  backgroundImage: const AssetImage('assets/pa.jpg'),
+                Container(
+                  width: 112,
+                  height: 112,
+                  decoration: const BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: Color(0xFFEEEEEE),
+                  ),
+                  child: ClipOval(
+                    child: Image.asset(
+                      'assets/pa.jpg',
+                      width: 112,
+                      height: 112,
+                      fit: BoxFit.cover,
+                      errorBuilder: (context, error, stackTrace) {
+                        return const Icon(
+                          Icons.person,
+                          size: 64,
+                          color: Color(0xFF6B7280),
+                        );
+                      },
+                    ),
+                  ),
                 ),
                 const SizedBox(height: 24),
                 const Text(
